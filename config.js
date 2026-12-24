@@ -3,15 +3,15 @@
 window.HRM_PUSH = {
   // 1) Firebase → Project settings → General → Your apps → Web app → SDK setup and configuration → Config
   firebaseConfig: {
-    apiKey: "ใส่ค่า apiKey",
-    authDomain: "ชื่อโปรเจกต์.firebaseapp.com",
-    projectId: "ชื่อโปรเจกต์",
-    storageBucket: "ชื่อโปรเจกต์.appspot.com",
-    messagingSenderId: "ใส่ค่า messagingSenderId",
-    appId: "ใส่ค่า appId"
+    apiKey: "AIzaSyAwtvaFbSVtNpAHcPbPSmGUVFN7PdGONZ4",
+    authDomain: "hrm-ok-push.firebaseapp.com",
+    projectId: "hrm-ok-push",
+    storageBucket: "hrm-ok-push.firebasestorage.app",
+    messagingSenderId: "223729649705",
+    appId: "1:223729649705:web:52bf3bb4b554a4e2017438"
   },
   // 2) Firebase → Project settings → Cloud Messaging → Web Push certificates → Key pair
-  vapidKey: "ใส่ Key pair (ขึ้นต้นด้วย B…)",
+  vapidKey: "BN_7z-vm9No2waIQhU_Gjjy9XbsU9K8WrxtyjEM23-3DoIRj6siPUIZ2_g1GLi4VYoVBe2WrryUsPiLC0YL4gXQ",
   // 3) URL ของ Apps Script (Deploy → Web app → …/exec)
-  gasUrl: "https://script.google.com/macros/s/xxxxxxxx/exec"
+  gasUrl: "https://script.google.com/macros/s/AKfycbyMRxOfOnpgp1kpkWFD_WvqI3ogvi3PWUyqsxz9eiR37An689M7blq3vw2ggumTrBNq6w/exec"
 };
