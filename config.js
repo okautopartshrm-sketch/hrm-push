@@ -13,5 +13,5 @@ window.HRM_PUSH = {
   // 2) Firebase → Project settings → Cloud Messaging → Web Push certificates → Key pair
   vapidKey: "BN_7z-vm9No2waIQhU_Gjjy9XbsU9K8WrxtyjEM23-3DoIRj6siPUIZ2_g1GLi4VYoVBe2WrryUsPiLC0YL4gXQ",
   // 3) URL ของ Apps Script (Deploy → Web app → …/exec)
-  gasUrl: "https://script.google.com/macros/s/AKfycbyMRxOfOnpgp1kpkWFD_WvqI3ogvi3PWUyqsxz9eiR37An689M7blq3vw2ggumTrBNq6w/exec"
+  gasUrl: "https://script.google.com/macros/s/AKfycbwPgSG9KQkVdjsVlfEwZOrxOPt4t7wsgguXQRuAzh_ApvftaK6Q0EyKx3L9VWi41TIxVQ/exec"
 };
